@@ -42,6 +42,3 @@ The Q-table shape is (n_states, n_actions) and initialized to zeros.
 - Add a CLI or config file to tune hyperparameters without editing source.
 - Save/load Q-table to persist training.
 - Add evaluation runs (no exploration) to measure learned policy.
-
-## License
-Add a LICENSE file for the intended license before publishing.
